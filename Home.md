@@ -1,6 +1,22 @@
 
-* Definir branchs
+# Documentação Técnica
 
-* Definir modelo de classes
+Branch principal: **main**
 
-* Definir arquitetura
+1 - Criar branch de trabalho a partir da **main**:
+
+* `git checkout -b feature/nome-modulo`
+
+ex:  `feature/modulo-cliente`
+
+2 - Após finalizar o ajustes é necessário salvar as alterações e dar um push em sua branch de trabalho:
+
+* No terminal de sua branch:
+
+`git add .`
+
+`git commit -m "feature: Função Criar clientes"`
+
+`git push`
+
+3 - Criar um merge para ******main******.
