@@ -17,6 +17,12 @@ ex:  `feature/modulo-cliente`
 
 `git commit -m "feature: Função Criar clientes"`
 
+**SEMPRE ATUALIZAR A BRANCH COM OS DADOS DA MAIN ANTES DO PUSH.**
+
+`git pull origin main`
+
+--> resolva os conflitos
+
 `git push`
 
 3 - Criar um merge para ******main******.
